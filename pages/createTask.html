@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+    <script src="https://kit.fontawesome.com/ba2f0772c4.js" crossorigin="anonymous"></script>
+    <script src="/js/script.js"></script>
+    <script src="/js/scriptCreate.js" defer></script>
+    <link rel="stylesheet" href="/css/styles.css" />
+    <link rel="stylesheet" href="/css/createStyle.css">
+    <title>Create Task</title>
+</head>
+<body>
+
+    <header>
+        <h1>Create Task</h1>
+    </header>
+
+    <main class="create-task">
+       
+        <h1>Ny oppgave</h1>
+
+        <form id="task-form">
+
+            <div class="form-group">
+                <label for="title">Tittel</label>
+                <input type="text" id="title" placeholder="Hva skal gjøres?" required>
+            </div>
+
+             <div class="form-group">
+            <label for="notes">Notater</label>
+            <textarea
+                id="notes"
+                rows="4"
+                placeholder="Valgfritt..."
+            ></textarea>
+        </div>
+
+         <div class="form-group">
+            <label for="date">Dato</label>
+            <input
+                type="date"
+                id="date"
+            >
+        </div>
+
+         <button type="submit">
+            Lagre Oppgave
+        </button>
+
+        </form>
+    </main>
+
+    <nav class="navbar">
+        <ul class="nav-list">
+            <li>
+                <a href="../index.html">
+                    <i class="fa-solid fa-list-check"></i>
+                </a>
+            </li>
+
+            <li class="add-btn">
+                <a href="createTask.html">
+                    <i class="fa-solid fa-circle-plus"></i>
+                </a>
+            </li>
+
+            <li>
+                <a href="pomodoro.html">
+                    <i class="fa-solid fa-stopwatch"></i>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+
+</body>
+</html>
